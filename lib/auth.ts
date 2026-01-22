@@ -9,7 +9,7 @@ export function signToken(user: { id: number; username: string }) {
 
 export function verifyToken(token: string) {
   try {
-    return jwt.verify(token, SECRET) as { sub: number; username: string; iat: number; exp: number };
+    return jwt.verify(token, SECRET) as any;
   } catch (e) {
     return null;
   }
