@@ -1,0 +1,14 @@
+[
+  {
+    "username": "jog",
+    "passwordHash": "$2a$08$5lVpW.KlWmTRN.td8NxVH.QVpVa2ZttxINpYvugDhwBLnRjhbRJd.",
+    "id": 1766649940036,
+    "createdAt": "2025-12-25T08:05:40.036Z"
+  },
+  {
+    "username": "Boo",
+    "passwordHash": "$2a$08$cwTXn9ocQk9HaxmXeBu7Te7ECxMJqUI9MLYGHgPVkSbiXk7eDKuSq",
+    "id": 1766650020989,
+    "createdAt": "2025-12-25T08:07:00.989Z"
+  }
+]
