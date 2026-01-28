@@ -10,5 +10,17 @@
     "passwordHash": "$2a$08$cwTXn9ocQk9HaxmXeBu7Te7ECxMJqUI9MLYGHgPVkSbiXk7eDKuSq",
     "id": 1766650020989,
     "createdAt": "2025-12-25T08:07:00.989Z"
+  },
+  {
+    "username": "Tiamat",
+    "passwordHash": "$2a$08$YaAsTDrD9Emi0POhoyv4v.9Grq11p0Sqa1umvOge9D56yzSPlZhmy",
+    "id": 1769080277278,
+    "createdAt": "2026-01-22T11:11:17.278Z"
+  },
+  {
+    "username": "James",
+    "passwordHash": "$2a$08$mM9ad8aJbYaUaXKhDse5vOUQ5axptWsqOMWY7b0mHWbXeN65Hy/7e",
+    "id": 1769080383919,
+    "createdAt": "2026-01-22T11:13:03.919Z"
   }
 ]
