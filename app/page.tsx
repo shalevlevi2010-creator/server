@@ -15,8 +15,12 @@ export default function Home() {
   const [authenticated, setAuthenticated] = useState(false);
   const [boards, setBoards] = useState<Boards>({ rank: "", journey: "", grades: "", name: "" });
   const [status, setStatus] = useState("");
+  const [isLocalhost, setIsLocalhost] = useState(false);
 
   useEffect(() => {
+    // Check if running on localhost
+    setIsLocalhost(window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1");
+    
     const savedUser = localStorage.getItem("currentUser");
     if (savedUser) {
       setUsername(savedUser);
@@ -131,7 +135,7 @@ export default function Home() {
             onChange={(e) => setPassword(e.target.value)}
           />
           <div className="flex gap-3 mt-3">
-            <button className="px-4 py-2 bg-green-600 text-white rounded hover:bg-green-700" onClick={registerUser}>הרשם</button>
+            {isLocalhost && <button className="px-4 py-2 bg-green-600 text-white rounded hover:bg-green-700" onClick={registerUser}>הרשם</button>}
             <button className="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700" onClick={loginUser}>התחבר</button>
           </div>
           {status && <div className="text-sm text-gray-600 mt-2">{status}</div>}
