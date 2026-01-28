@@ -22,5 +22,11 @@
     "passwordHash": "$2a$08$mM9ad8aJbYaUaXKhDse5vOUQ5axptWsqOMWY7b0mHWbXeN65Hy/7e",
     "id": 1769080383919,
     "createdAt": "2026-01-22T11:13:03.919Z"
+  },
+  {
+    "username": "Tal",
+    "passwordHash": "$2a$08$BwBzQ9MpQrXz6qJZOeDD8ucLuOzPmbtvgVew534p7MxtVu7D1TxIG",
+    "id": 1769599220897,
+    "createdAt": "2026-01-28T11:20:20.898Z"
   }
 ]
